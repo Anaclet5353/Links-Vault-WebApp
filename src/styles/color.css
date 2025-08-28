@@ -1,0 +1,17 @@
+:root {
+  --color-primary: #5A6A80;
+  --color-primary-light: #7A8AA0;
+  --color-primary-dark: #3A4A60;
+  --color-secondary: #00BFFF; /* A bright, welcoming blue */
+  --color-secondary-light: #4DD9FF;
+  --color-secondary-dark: #009ACD;
+  --color-background: #F8F9FA;
+  --color-card-background: #FFFFFF;
+  --color-border: #E0E0E0;
+  --color-text-primary: #333333;
+  --color-text-secondary: #666666;
+  --color-accent: var(--color-secondary);
+  --color-accent-hover: var(--color-secondary-light);
+  --color-success: #28a745;
+  --color-danger: #dc3545;
+}
